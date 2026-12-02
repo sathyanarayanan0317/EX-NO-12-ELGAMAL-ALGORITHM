@@ -1,7 +1,7 @@
 # EX-NO-12-ELGAMAL-ALGORITHM
 
-### DEVELOPER: ADITHYA NM
-### REGISTER NO: 212225040011
+### DEVELOPER: Sathyanarayanan M
+### REGISTER NO: 212224040300
 
 ## AIM:
 To Implement ELGAMAL ALGORITHM
@@ -105,7 +105,8 @@ int main() {
 ```
 
 ## Output:
-<img width="766" height="686" alt="image" src="https://github.com/user-attachments/assets/6244484e-72ff-45a6-8444-12900e1d8e5c" />
+<img width="1917" height="910" alt="image" src="https://github.com/user-attachments/assets/4fea6bf5-2c41-483b-afa2-413b06a126d0" />
+
 
 
 ## Result:
